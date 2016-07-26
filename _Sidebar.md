@@ -9,11 +9,12 @@
 * [[Testing Changes to the Application]]
 * [[Deploying the Application]]
 
-**Development**
+**Current Development**
 * [[Hull Design]]
 * [[Propulsion]]
 * [[Electrical System]]
 * [[Control Narrative]]
+* [[Communication Network]]
 * [[Data Collection]]
 
 **Design Files**
@@ -22,3 +23,8 @@
 * [[Electrical Schematics]]
 * [[Network Topology]]
 * [[Topological diagram]]
+
+**Future Features**
+* [[Onboard Camera]]
+* [[High-Bandwidth Communication]]
+* [[Unlimited Range]]
