@@ -16,7 +16,7 @@
 * [[Control Narrative]]
 * [[Data Collection]]
 
-**Hardware and misc.**
+**Design Files**
 * [[Electronics Parts List]]
 * [[Configuration]]
 * [[Electrical Schematics]]
