@@ -1,0 +1,1 @@
+Stable releases of software configuration files for various devices will be placed here.
