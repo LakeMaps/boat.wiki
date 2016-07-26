@@ -1,0 +1,3 @@
+An onboard camera could be used to take photos or videos of specific points of interest on the shoreline of a lake being mapped. Additionally, it could be used to record video for later playback to determine the performance of the boat under various conditions. A recording could be manually triggered from the wireless link.
+
+If [[High-Bandwidth Communication]] is implemented, a camera could be used to live-steam from the boat as a method of controlling the boat remotely when not in line-of-sight.
