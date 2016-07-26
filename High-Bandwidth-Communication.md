@@ -1,0 +1,1 @@
+High-Bandwidth Communication involves a wireless link that is capable of carrying enough data to enable remote piloting using a live video feed. This is especially useful when the boat has encountered problems and is not within line of sight.
