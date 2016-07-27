@@ -6,6 +6,9 @@ The Autonomous Control System of the vessel must meet the following design crite
 * Capable of navigating a course successfully while experiencing 30 cm waves
 
 ## Control Modes
+### Autonomous
+### Standby
+### Path Upload
 ### Return Home
 The Return Home control mode is defined as the boat being in an autonomous state where the only waypoint in the queue is the 'Home' location (the position from which the boat was launched on that mission).
 ### Remote
