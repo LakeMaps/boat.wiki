@@ -16,5 +16,5 @@ The Remote control mode is defined as the boat being piloted from the shore manu
 
 The following are errors to which the system must respond:
 * Loss of Wireless Link (Type 1): If, while in Control Mode: Remote, no communication is received for three (3) seconds, log an error indicating "Loss of Comms, Type 1" and appropriate metadata. Automatically switch to Control Mode: Autonomous, clear the waypoint queue and set next waypoint to position (lat, long) of last good communications and hold. 
-* Loss of Wireless Link (Type 2): If, following return to position of last good communications, wireless link is not reestablished after 10 seconds, log an error indicating "Loss of Comms, Level 2" with appropriate metadata. At this point, automatically switch to Control Mode: Return Home.
+* Loss of Wireless Link (Type 2): If, following return to position of last good communications, wireless link is not reestablished after 10 seconds, log an error indicating "Loss of Comms, Type 2" with appropriate metadata. At this point, automatically switch to Control Mode: Return Home.
 * Low Battery: If the battery voltage drops below the permissible level (with a delay of 10 seconds), log an error indicating 'Battery Low' and appropriate metadata. Automatically switch to Control Mode: Return Home. Boat will return to launch point autonomously.
