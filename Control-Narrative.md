@@ -7,6 +7,8 @@ The Autonomous Control System of the vessel must meet the following design crite
 
 ## Control Modes
 ### Autonomous
+Autonomous mode is defined as the boat being able to be released in a body of water and autonomously navigate without the use of pre-defined paths. It requires a control system that is able to locate and follow the shoreline (at a reduced speed) based on a specified minimum depth. The boat would first trace the shoreline of a pond and then begin a grid pattern to fill in the outlined shore.
+### Path Following
 ### Standby
 ### Path Upload
 ### Return Home
