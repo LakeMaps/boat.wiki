@@ -3,12 +3,6 @@
 * [[Project Overview]]
 * [[Inspirations]]
 
-**Getting things done**
-* [[Quick Start]]
-* [[Walkthrough: Adding a Feature]]
-* [[Testing Changes to the Application]]
-* [[Deploying the Application]]
-
 **Current Development**
 * [[Hull Design]]
 * [[Propulsion]]
