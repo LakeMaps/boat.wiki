@@ -16,7 +16,7 @@
 * [[Configuration]]
 * [[Electrical Schematics]]
 * [[Network Topology]]
-* [[Topological diagram]]
+* [[Block Diagram]]
 * [[Development Kit]]
 
 **Future Features**
