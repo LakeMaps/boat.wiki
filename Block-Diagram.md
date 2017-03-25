@@ -6,4 +6,8 @@
 
 # Rev 1.2
 
-![1.2 Block Diagram](https://cloud.githubusercontent.com/assets/10678515/24324237/bf6bbc18-1165-11e7-9f42-b0e4c1edb6ad.png)
+![1.2 Block Diagram](https://cloud.githubusercontent.com/assets/10678515/24324348/e6ef5f18-1167-11e7-8a8d-8765d39148f0.png)
+
+# Rev 1.3
+
+![1.3 Block Diagram](https://cloud.githubusercontent.com/assets/10678515/24324338/adba0644-1167-11e7-91f6-aab650fe6cc4.png)
