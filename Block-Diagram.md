@@ -1,4 +1,4 @@
-The Block Diagram for the current revision of the boat:
+The Block Diagram for Rev 1.0.1 (Current Revision)
 
 [![Block Diagram][1]][1]
 
