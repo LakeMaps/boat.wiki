@@ -1,5 +1,5 @@
 # Current Revision
 
-[![1.3 Block Diagram][1.3]][1.3]
+[![1.3.1 Block Diagram][1.3.1]][1.3.1]
 
-  [1.3]:https://user-images.githubusercontent.com/10678515/32867019-22811300-ca45-11e7-9e3c-c24446d215a5.png
+  [1.3.1]:https://user-images.githubusercontent.com/10678515/36636990-75a8f320-19ac-11e8-85c1-c777fec7cb4a.png
